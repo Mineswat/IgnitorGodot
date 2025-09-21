@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://cgvx2lru6f8jn"]
+
+[node name="FgcCamera" type="Camera3D"]
+current = true

@@ -1,0 +1,13 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://b32a1x31iucry"]
+
+[ext_resource type="FontFile" uid="uid://dvt8uokhfjy57" path="res://IgnitorHeart/UI/Font/Vipnagorgialla Rg.otf" id="1_kv37a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kv37a"]
+bg_color = Color(0.29954743, 0.29954746, 0.2995473, 1)
+
+[resource]
+default_font = ExtResource("1_kv37a")
+default_font_size = 79
+Button/colors/font_color = Color(0.8545883, 0.8822615, 0.8736097, 1)
+Button/colors/font_hover_color = Color(0.35531327, 0.3553136, 0.3553143, 1)
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_kv37a")

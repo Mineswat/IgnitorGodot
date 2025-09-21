@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://vlprguyqafv0"]
+
+[ext_resource type="Shader" uid="uid://btcr5cbogi5b4" path="res://IgnitorHeart/UI/Materials/sh_background.tres" id="1_dnmh2"]
+[ext_resource type="Texture2D" uid="uid://b5dehk08us18h" path="res://IgnitorHeart/UI/Textures/T_Smoke_Tiled_D.PNG" id="2_l2xt4"]
+
+[resource]
+shader = ExtResource("1_dnmh2")
+shader_parameter/Colour_01 = Color(0, 0.011764706, 0.23529412, 1)
+shader_parameter/Colour_02 = Color(0, 0.17254902, 1, 1)
+shader_parameter/background = ExtResource("2_l2xt4")

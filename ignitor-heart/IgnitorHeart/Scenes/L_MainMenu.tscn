@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://cgyf1ye3d43qf"]
+
+[ext_resource type="PackedScene" uid="uid://dkdtqngo5acni" path="res://IgnitorHeart/UI/Scenes/UI_IntroMenu.tscn" id="1_l7uih"]
+[ext_resource type="PackedScene" uid="uid://car6s617tv8h6" path="res://IgnitorHeart/UI/Scenes/UI_MainMenu.tscn" id="2_xr573"]
+
+[node name="LMainMenu" type="Node3D"]
+
+[node name="Main" parent="." node_paths=PackedStringArray("node") instance=ExtResource("1_l7uih")]
+node = NodePath("../UiMainMenu")
+
+[node name="UiMainMenu" parent="." instance=ExtResource("2_xr573")]
+visible = false

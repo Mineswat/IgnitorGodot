@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://c30gwhehcuiuo"]
+
+[ext_resource type="PackedScene" uid="uid://cgvx2lru6f8jn" path="res://IgnitorHeart/Logic/FGC_camera.tscn" id="1_2ejgt"]
+[ext_resource type="PackedScene" uid="uid://7bfk4qk433fq" path="res://IgnitorHeart/Logic/CharacterFighter.tscn" id="2_16rit"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_16rit"]
+size = Vector2(25, 25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_16rit"]
+size = Vector3(25, 1, 25)
+
+[node name="LDevStage" type="Node3D"]
+
+[node name="FgcCamera" parent="." instance=ExtResource("1_2ejgt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.053106308, 0.85394037, 2.2268214)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.3281318, -0.7874947, 0.52171034, 0.41926506, 0.61632144, 0.6666069, -0.8464906, 0, 0.53240365, 0, 1.745897, 0)
+
+[node name="Fighter" parent="." instance=ExtResource("2_16rit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1192765, 1.9756505, -0.22401977)
+
+[node name="Area3D" type="Area3D" parent="."]
+disable_mode = 1
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D"]
+mesh = SubResource("PlaneMesh_16rit")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.19356233, 0)
+shape = SubResource("BoxShape3D_16rit")
+debug_color = Color(0, 0.59607846, 0.7019608, 1)
